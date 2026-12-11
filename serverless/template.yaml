@@ -586,6 +586,7 @@ Resources:
         must:
           - API behavior keeps TTL=0 & origin verification header
           - static origin uses OAC, not public S3 website
+          - API origin response timeout exceeds the Laravel Lambda timeout of 29s
         mutable: change-with-constraints
     Properties:
       DistributionConfig:

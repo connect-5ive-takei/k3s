@@ -120,17 +120,21 @@ Resources:
                   - lambda:CreateFunction
                   - lambda:DeleteFunctionConcurrency
                   - lambda:DeleteFunction
+                  - lambda:DeleteFunctionEventInvokeConfig
                   - lambda:GetFunction
                   - lambda:GetFunctionConfiguration
+                  - lambda:GetFunctionEventInvokeConfig
                   - lambda:ListTags
                   - lambda:ListVersionsByFunction
                   - lambda:PutFunctionConcurrency
+                  - lambda:PutFunctionEventInvokeConfig
                   - lambda:PublishVersion
                   - lambda:RemovePermission
                   - lambda:TagResource
                   - lambda:UntagResource
                   - lambda:UpdateFunctionCode
                   - lambda:UpdateFunctionConfiguration
+                  - lambda:UpdateFunctionEventInvokeConfig
                 Resource:
                   - !Sub "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${BackendStackName}-*"
                   - !Sub "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${SummarizerStackName}-*"
